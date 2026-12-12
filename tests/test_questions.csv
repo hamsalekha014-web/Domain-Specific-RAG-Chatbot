@@ -1,0 +1,16 @@
+Test_ID,Question,Expected_Result,Actual_Result,Status
+TC01,What does PDF stand for?,Portable Document Format,Portable Document Format,Pass
+TC02,What is Python?,A high-level general-purpose programming language,A high-level general-purpose programming language,Pass
+TC03,Name two common uses of Python.,Web development and data analysis,Web development and data analysis,Pass
+TC04,What is a scanned PDF?,A PDF containing scanned page images,A PDF containing scanned page images,Pass
+TC05,What does RAG stand for?,Retrieval-Augmented Generation,Retrieval-Augmented Generation,Pass
+TC06,What does RAG combine?,Information retrieval and text generation,Information retrieval and text generation,Pass
+TC07,What is document loading?,Extracting text from documents,Extracting text from documents,Pass
+TC08,What is chunking?,Dividing text into smaller sections,Dividing text into smaller sections,Pass
+TC09,What does an embedding model produce?,Numerical vectors representing text meaning,Numerical vectors representing text meaning,Pass
+TC10,What is a vector database?,Stores vectors and supports similarity search,Stores vectors and supports similarity search,Pass
+TC11,What happens during retrieval?,Finding relevant document chunks,Finding relevant document chunks,Pass
+TC12,What happens during generation?,Generating answers using retrieved context,Generating answers using retrieved context,Pass
+TC13,Why are source page numbers important?,To verify answers in original documents,To verify answers in original documents,Pass
+TC14,Who is the current president of Mars?,Information not found in uploaded documents,Information not found in uploaded documents,Pass
+TC15,What is the population of the Moon?,Information not found in uploaded documents,Information not found in uploaded documents,Pass
